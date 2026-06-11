@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="Moaz Latif — Computer Science student & full-stack developer. Portfolio showcasing projects, academics, and skills." />
+    <meta name="author" content="Moaz Latif" />
+    <title>Moaz Latif — Developer Portfolio</title>
+
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
+    <script src="https://use.fontawesome.com/releases/v5.15.1/js/all.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+    <link href="css/styles.css" rel="stylesheet" />
+    <link href="css/custom.css" rel="stylesheet" />
+  <style>
+    .portfolio-item .portfolio-caption { background: #0d0a20 !important; border-top: 1px solid rgba(124,58,237,0.25) !important; }
+    .portfolio-item .portfolio-caption .portfolio-caption-heading { color: #ffffff !important; font-weight: 700; font-size: 1.05rem; margin-bottom: 4px; }
+    .portfolio-item .portfolio-caption .portfolio-caption-subheading { color: #06b6d4 !important; }
+    body .timeline .timeline-image img { display: none !important; }
+    body .timeline .timeline-image { width: 60px !important; height: 60px !important; top: 18px !important; font-size: 1.2rem !important; }
+    body .timeline-panel { background: rgba(255,255,255,0.04) !important; border: 1px solid rgba(124,58,237,0.25) !important; border-radius: 16px !important; box-shadow: none !important; }
+    body .timeline-panel .timeline-heading h4 { color: #06b6d4 !important; font-size: 0.85rem !important; }
+    body .timeline-panel .timeline-heading h4.subheading { color: #ffffff !important; font-size: 1.1rem !important; }
+    body .timeline-panel .timeline-body p { color: #94a3b8 !important; }
+    section.bg-light, div.bg-light { background: rgba(255,255,255,0.02) !important; }
+  </style>
+  </head>
+
+  <body id="page-top">
+
+    <!--NAVIGATION -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+      <div class="container">
+        <a class="navbar-brand js-scroll-trigger" href="#page-top" style="font-family:'Outfit',sans-serif;font-weight:800;font-size:1.3rem;color:#fff">
+          <span style="color:#a78bfa">&lt;</span>Moaz<span style="color:#06b6d4">.</span>dev<span style="color:#a78bfa">/&gt;</span>
+        </a>
+        <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+          Menu <i class="fas fa-bars ml-1"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+          <ul class="navbar-nav text-uppercase ml-auto">
+            <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#services">Skills</a></li>
+            <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#portfolio">Projects</a></li>
+            <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#academics">Academics</a></li>
+            <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#favourites">Favourites</a></li>
+            <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO / MASTHEAD -->
+    <header class="masthead" id="hero">
+      <!-- floating particles -->
+      <div class="hero-particles" id="particles"></div>
+
+      <div class="container" style="position:relative;z-index:2;text-align:center">
+        <p class="masthead-greeting">👋 Hello, World! I'm</p>
+        <div class="masthead-subheading">Computer Science Student &amp; Developer</div>
+        <h1 class="masthead-heading">
+          <span class="gradient-text">Moaz Latif</span>
+        </h1>
+        <p class="masthead-tagline">
+          <span id="typed-text"></span><span class="typed-cursor">|</span>
+        </p>
+
+        <!-- Stats strip -->
+        <div class="row justify-content-center mt-4 mb-5">
+          <div class="col-auto">
+            <div class="about-strip d-flex align-items-center" style="flex-wrap:wrap;gap:30px;justify-content:center;">
+              <div class="stat-box">
+                <div class="stat-number">3</div>
+                <div class="stat-label">Projects</div>
+              </div>
+              <div style="width:1px;height:50px;background:rgba(124,58,237,0.3)"></div>
+              <div class="stat-box">
+                <div class="stat-number">3+</div>
+                <div class="stat-label">Years Coding</div>
+              </div>
+              <div style="width:1px;height:50px;background:rgba(124,58,237,0.3)"></div>
+              <div class="stat-box">
+                <div class="stat-number">B.Sc.</div>
+                <div class="stat-label">CS Degree</div>
+              </div>
+              <div style="width:1px;height:50px;background:rgba(124,58,237,0.3)"></div>
+              <div class="stat-box">
+                <div class="stat-number">∞</div>
+                <div class="stat-label">Curiosity</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a class="btn btn-primary btn-xl text-uppercase js-scroll-trigger" href="#services" id="hero-cta-btn">
+          Explore My Work <i class="fas fa-chevron-down ml-2"></i>
+        </a>
+      </div>
+
+      <div class="scroll-indicator">
+        <p>Scroll</p>
+        <span></span>
+      </div>
+    </header>
+
+    <!-- SECTION 1 — SKILLS / SERVICES-->
+    <section class="page-section" id="services">
+      <div class="container">
+        <div class="text-center mb-5 reveal">
+          <span class="section-label">// What I Do</span>
+          <h2 class="section-heading">My <span>Skills &amp; Services</span></h2>
+          <p class="section-subheading">From frontend magic to backend logic — here's what I bring to the table.</p>
+        </div>
+
+        <div class="row">
+          <!-- Card 1 -->
+          <div class="col-lg-4 col-md-6 mb-4 reveal">
+            <div class="service-card">
+              <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+              <h4>Mobile App Development</h4>
+              <p>Built full-stack mobile apps using React Native &amp; Expo. My flagship project WomenSafe integrates real-time maps, SOS alerts, and user authentication.</p>
+              <div class="skill-tags">
+                <span class="skill-tag">React Native</span>
+                <span class="skill-tag">Expo</span>
+                <span class="skill-tag">Firebase</span>
+              </div>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="col-lg-4 col-md-6 mb-4 reveal">
+            <div class="service-card">
+              <div class="service-icon"><i class="fas fa-globe"></i></div>
+              <h4>Web Development</h4>
+              <p>Crafting responsive, modern websites using React, Next.js, and Bootstrap. Focused on clean code, accessibility, and stunning UI/UX design principles.</p>
+              <div class="skill-tags">
+                <span class="skill-tag">React</span>
+                <span class="skill-tag">HTML/CSS</span>
+                <span class="skill-tag">Bootstrap</span>
+              </div>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="col-lg-4 col-md-6 mb-4 reveal">
+            <div class="service-card">
+              <div class="service-icon"><i class="fas fa-map-marked-alt"></i></div>
+              <h4>Geospatial &amp; Maps</h4>
+              <p>Implemented safe route navigation with Leaflet.js &amp; OpenStreetMap APIs. Experience with real-time geo-queries and incident mapping for live apps.</p>
+              <div class="skill-tags">
+                <span class="skill-tag">Leaflet.js</span>
+                <span class="skill-tag">Nominatim</span>
+                <span class="skill-tag">OpenStreetMap</span>
+              </div>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="col-lg-4 col-md-6 mb-4 reveal">
+            <div class="service-card">
+              <div class="service-icon"><i class="fas fa-database"></i></div>
+              <h4>Backend &amp; Databases</h4>
+              <p>Comfortable with Firebase Realtime Database, Firestore, and RESTful API design. Experience in user authentication, data modelling and cloud functions.</p>
+              <div class="skill-tags">
+                <span class="skill-tag">Firebase</span>
+                <span class="skill-tag">REST APIs</span>
+                <span class="skill-tag">Node.js</span>
+              </div>
+            </div>
+          </div>
+          <!-- Card 5 -->
+          <div class="col-lg-4 col-md-6 mb-4 reveal">
+            <div class="service-card">
+              <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+              <h4>UI/UX Design</h4>
+              <p>Passionate about user-centric design. Skilled in building glassmorphism UIs, micro-animations, dark themes, and mobile-first responsive layouts.</p>
+              <div class="skill-tags">
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">Figma</span>
+                <span class="skill-tag">Animations</span>
+              </div>
+            </div>
+          </div>
+          <!-- Card 6 -->
+          <div class="col-lg-4 col-md-6 mb-4 reveal">
+            <div class="service-card">
+              <div class="service-icon"><i class="fas fa-code"></i></div>
+              <h4>Programming Languages</h4>
+              <p>Strong foundation in multiple languages learned through university coursework and self-taught projects. Always exploring new technologies.</p>
+              <div class="skill-tags">
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Java</span>
+                <span class="skill-tag">C++</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--SECTION 2 — PORTFOLIO / PROJECTS -->
+    <section class="page-section bg-light" id="portfolio">
+      <div class="container">
+        <div class="text-center mb-5 reveal">
+          <span class="section-label">// What I've Built</span>
+          <h2 class="section-heading">My <span>Projects</span></h2>
+          <p class="section-subheading">A collection of real-world applications I've designed and developed.</p>
+        </div>
+
+        <div class="row">
+
+          <!-- Project 1: WomenSafe -->
+          <div class="col-lg-4 col-sm-6 mb-4 reveal">
+            <div class="portfolio-item">
+              <a class="portfolio-link" data-toggle="modal" href="#portfolioModal1">
+                <div class="portfolio-hover">
+                  <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+                </div>
+                <img class="img-fluid" src="assets/img/portfolio/womensafe.png" alt="WomenSafe App" style="width:100%;height:220px;object-fit:cover;" />
+              </a>
+              <div class="portfolio-caption">
+                <div class="portfolio-caption-heading">WomenSafe App</div>
+                <div class="portfolio-caption-subheading">React Native · Firebase · Leaflet</div>
+                <div class="mt-2">
+                  <span class="project-badge badge-react">React Native</span>
+                  <span class="project-badge badge-firebase">Firebase</span>
+                  <span class="project-badge badge-leaflet">Maps</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Portfolio Website -->
+          <div class="col-lg-4 col-sm-6 mb-4 reveal">
+            <div class="portfolio-item">
+              <a class="portfolio-link" data-toggle="modal" href="#portfolioModal2">
+                <div class="portfolio-hover">
+                  <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+                </div>
+                <img class="img-fluid" src="assets/img/portfolio/portfolio-site.png" alt="Portfolio Website" style="width:100%;height:220px;object-fit:cover;" />
+              </a>
+              <div class="portfolio-caption">
+                <div class="portfolio-caption-heading">Personal Portfolio</div>
+                <div class="portfolio-caption-subheading">HTML · CSS · Bootstrap</div>
+                <div class="mt-2">
+                  <span class="project-badge badge-js">JavaScript</span>
+                  <span class="project-badge badge-bootstrap">Bootstrap</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-sm-6 mb-4 reveal">
+            <div class="portfolio-item">
+              <a class="portfolio-link" data-toggle="modal" href="#portfolioModal3">
+                <div class="portfolio-hover">
+                  <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+                </div>
+                <div style="width:100%; height:220px; background:linear-gradient(135deg, #1e3a8a, #3b82f6); display:flex; align-items:center; justify-content:center; flex-direction:column; gap:10px;">
+                  <i class="fas fa-network-wired" style="font-size:3rem; color:#60a5fa;"></i>
+                  <span style="font-family:'Fira Code',monospace; color:#93c5fd; font-size:0.9rem;">ip_tracker.js</span>
+                </div>
+              </a>
+              <div class="portfolio-caption">
+                <div class="portfolio-caption-heading">IP Address & Weather Tracker</div>
+                <div class="portfolio-caption-subheading">React · OpenWeatherMap · API</div>
+                <div class="mt-2">
+                  <span class="project-badge badge-leaflet" style="background-color: #1e3a8a; color: white; padding: 2px 8px; border-radius: 4px; font-size: 0.8rem;">Networking</span>
+                  <span class="project-badge badge-js" style="background-color: #3b82f6; color: white; padding: 2px 8px; border-radius: 4px; font-size: 0.8rem;">API Integration</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--SECTION 3 — ACADEMICS -->
+    <section class="page-section" id="academics">
+      <div class="container">
+        <div class="text-center mb-5 reveal">
+          <span class="section-label">// My Story</span>
+          <h2 class="section-heading">Academic <span>Journey</span></h2>
+          <p class="section-subheading">From my first line of code to building full-stack applications — here's how I got here.</p>
+        </div>
+
+        <ul class="timeline">
+
+          <!-- Step 1 -->
+          <li class="reveal">
+            <div class="timeline-image" style="display:flex;align-items:center;justify-content:center;">
+              <i class="fas fa-school" style="color:#fff;font-size:1.5rem;"></i>
+            </div>
+            <div class="timeline-panel">
+              <div class="timeline-heading">
+                <h4>2020 — 2022</h4>
+                <h4 class="subheading">Secondary School &amp; First Code</h4>
+              </div>
+              <div class="timeline-body">
+                <p>Discovered programming during my high school years. Started with basic algorithms and fell in love with problem-solving. Built my first simple HTML/CSS pages and realized I wanted to pursue a career in computer science.</p>
+              </div>
+            </div>
+          </li>
+
+          <!-- Step 2 -->
+          <li class="timeline-inverted reveal">
+            <div class="timeline-image" style="display:flex;align-items:center;justify-content:center;">
+              <i class="fas fa-university" style="color:#fff;font-size:1.5rem;"></i>
+            </div>
+            <div class="timeline-panel">
+              <div class="timeline-heading">
+                <h4>2023</h4>
+                <h4 class="subheading">Enrolled in B.Sc. Computer Science</h4>
+              </div>
+              <div class="timeline-body">
+                <p>Began my BSc Computer Science degree. Dived into core subjects including Data Structures, Algorithms, Operating Systems, Databases, and Object-Oriented Programming. University gave me a strong theoretical foundation to build real-world projects.</p>
+              </div>
+            </div>
+          </li>
+
+          <!-- Step 3 -->
+          <li class="reveal">
+            <div class="timeline-image" style="display:flex;align-items:center;justify-content:center;">
+              <i class="fas fa-laptop-code" style="color:#fff;font-size:1.5rem;"></i>
+            </div>
+            <div class="timeline-panel">
+              <div class="timeline-heading">
+                <h4>2023</h4>
+                <h4 class="subheading">Discovering Full-Stack Development</h4>
+              </div>
+              <div class="timeline-body">
+                <p>Started self-learning React and Firebase alongside university. Built small web projects to practice. The combination of academic knowledge and hands-on projects helped me grow rapidly as a developer.</p>
+              </div>
+            </div>
+          </li>
+
+          <!-- Step 4 -->
+          <li class="timeline-inverted reveal">
+            <div class="timeline-image" style="display:flex;align-items:center;justify-content:center;">
+              <i class="fas fa-mobile-alt" style="color:#fff;font-size:1.5rem;"></i>
+            </div>
+            <div class="timeline-panel">
+              <div class="timeline-heading">
+                <h4>2024 — 2025</h4>
+                <h4 class="subheading">WomenSafe — B.Sc. Thesis Project</h4>
+              </div>
+              <div class="timeline-body">
+                <p>Developed the WomenSafe application as my B.Sc. thesis. This full-stack mobile app features real-time incident reporting, safe route navigation with hazard avoidance, emergency SOS functionality, and complete user authentication — all documented in a comprehensive academic thesis.</p>
+              </div>
+            </div>
+          </li>
+
+          <!-- Step 5 -->
+          <li class="timeline-inverted reveal">
+            <div class="timeline-image" style="display:flex;align-items:center;justify-content:center;">
+              <i class="fas fa-rocket" style="color:#fff;font-size:1.5rem;"></i>
+            </div>
+            <div class="timeline-panel">
+              <div class="timeline-heading">
+                <h4>2026 — Present</h4>
+                <h4 class="subheading">Internship &amp; Continuous Growth</h4>
+              </div>
+              <div class="timeline-body">
+                <p>Joined LimeLightR as an intern to apply real-world development experience. Actively building responsive websites, deepening my knowledge of modern JavaScript frameworks, and working toward becoming a professional full-stack developer. The journey continues! 🚀</p>
+              </div>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECTION 4 — FAVOURITES-->
+    <section class="page-section bg-light" id="favourites">
+      <div class="container">
+        <div class="text-center mb-5 reveal">
+          <span class="section-label">// Beyond Code</span>
+          <h2 class="section-heading">My <span>Favourites</span></h2>
+          <p class="section-subheading">Life is more than just code — here are the things that make me, me.</p>
+        </div>
+
+        <div class="row">
+
+          <!-- Activities -->
+          <div class="col-lg-3 col-md-6 mb-4 reveal">
+            <div class="fav-card">
+              <span class="fav-emoji">🎮</span>
+              <h5>Favourite Activities</h5>
+              <ul class="fav-list">
+                <li>Coding side projects</li>
+                <li>Playing video games</li>
+                <li>Watching tech YouTube</li>
+                <li>Solving LeetCode problems</li>
+                <li>Learning new frameworks</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Food -->
+          <div class="col-lg-3 col-md-6 mb-4 reveal">
+            <div class="fav-card">
+              <span class="fav-emoji">🍕</span>
+              <h5>Favourite Foods</h5>
+              <ul class="fav-list">
+                <li>Pizza (always)</li>
+                <li>Shawarma</li>
+                <li>Koshary</li>
+                <li>Sushi</li>
+                <li>Coffee ☕ (fuel)</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Sports -->
+          <div class="col-lg-3 col-md-6 mb-4 reveal">
+            <div class="fav-card">
+              <span class="fav-emoji">⚽</span>
+              <h5>Favourite Sports</h5>
+              <ul class="fav-list">
+                <li>Football / Soccer</li>
+                <li>Table Tennis</li>
+                <li>Swimming</li>
+                <li>Cycling</li>
+                <li>Watching F1 racing</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Tech / Tools -->
+          <div class="col-lg-3 col-md-6 mb-4 reveal">
+            <div class="fav-card">
+              <span class="fav-emoji">💻</span>
+              <h5>Favourite Tech Stack</h5>
+              <ul class="fav-list">
+                <li>VS Code IDE</li>
+                <li>React / React Native</li>
+                <li>Firebase</li>
+                <li>Dark mode everything</li>
+                <li>Vim keybindings</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Fun quote -->
+        <div class="row mt-4 reveal">
+          <div class="col-lg-8 mx-auto text-center">
+            <div style="background:linear-gradient(135deg,rgba(124,58,237,0.1),rgba(6,182,212,0.05));border:1px solid rgba(124,58,237,0.2);border-radius:16px;padding:35px 40px;">
+              <p style="font-family:'Fira Code',monospace;font-size:1.1rem;color:#a78bfa;margin:0;line-height:1.8;">
+                "Code is like humor. When you have to explain it, it's bad."<br>
+                <span style="font-size:0.8rem;color:#64748b;font-style:italic;">— Cory House</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 — CONTACT -->
+<section class="page-section" id="contact">
+      <div class="container">
+        <div class="text-center mb-5 reveal">
+          <span class="section-label">// Get In Touch</span>
+          <h2 class="section-heading">Let's <span>Connect</span></h2>
+          <p class="section-subheading">Have a project idea or just want to say hi? Drop me a message!</p>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-4 mb-4 reveal">
+            <div class="contact-info-card">
+              <div class="contact-info-icon">📧</div>
+              <div>
+                <h6>Email</h6>
+                <p><a href="mailto:moazlatif531@gmail.com" style="color:inherit">moazlatif531@gmail.com</a></p>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-info-icon">🐙</div>
+              <div>
+                <h6>GitHub</h6>
+                <p><a href="https://github.com/moazllatif" target="_blank" rel="noopener" style="color:inherit">github.com/moazllatif</a></p>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-info-icon">💼</div>
+              <div>
+                <h6>LinkedIn</h6>
+                <p><a href="https://linkedin.com/in/moazllatif" target="_blank" rel="noopener" style="color:inherit">linkedin.com/in/moazllatif</a></p>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-info-icon">📍</div>
+              <div>
+                <h6>Location</h6>
+                <p>Available Worldwide 🌍</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-8 reveal">
+            <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+
+              <input type="hidden" name="access_key" value="089a4492-b7d2-4849-b050-f441e54ce09c">
+              <input type="hidden" name="from_name" value="Moaz Portfolio">
+              <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+              <div class="row mb-3">
+                <div class="col-md-6 mb-3">
+                  <div class="form-group">
+                    <input class="form-control" id="name" name="name" type="text" placeholder="Your Name *" required />
+                  </div>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <div class="form-group">
+                    <input class="form-control" id="email" name="email" type="email" placeholder="Your Email *" required />
+                  </div>
+                </div>
+              </div>
+              <div class="form-group mb-3">
+                <input class="form-control" id="subject" name="subject" type="text" placeholder="Subject *" required />
+              </div>
+              <div class="form-group mb-4">
+                <textarea class="form-control" id="message" name="message" placeholder="Your Message *" required></textarea>
+              </div>
+              <div class="text-center">
+                <div id="form-result" class="mt-2 mb-3" style="font-weight: 500;"></div>
+                <button class="btn btn-primary btn-xl text-uppercase" id="sendMessageButton" type="submit">
+                  <i class="fas fa-paper-plane mr-2"></i> Send Message
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer py-4">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-4 text-lg-left">
+            <span style="font-family:'Fira Code',monospace;font-size:0.85rem;color:#475569;">
+              &copy; 2026 <span style="color:#a78bfa">Moaz Latif</span> — Made with ❤️
+            </span>
+          </div>
+          <div class="col-lg-4 my-3 my-lg-0 text-center">
+            <a class="btn btn-dark btn-social mx-2" href="https://github.com/moazllatif" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a class="btn btn-dark btn-social mx-2" href="https://linkedin.com/in/moazllatif" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a class="btn btn-dark btn-social mx-2" href="mailto:moazlatif531@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+          <div class="col-lg-4 text-lg-right" style="font-size:0.8rem;">
+            <a class="mr-3 js-scroll-trigger" href="#services">Skills</a>
+            <a class="js-scroll-trigger" href="#portfolio">Projects</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="portfolio-modal modal fade" id="portfolioModal1" tabindex="-1" role="dialog" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="close-modal" data-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+          <div class="container py-5">
+            <div class="row justify-content-center">
+              <div class="col-lg-10">
+                <div class="modal-body text-center">
+                  <h2 class="text-uppercase">WomenSafe App</h2>
+                  <p class="item-intro">Full-Stack Mobile Safety Application — B.Sc. Thesis Project</p>
+                  <img class="img-fluid d-block mx-auto rounded mb-4" src="assets/img/portfolio/womensafe.png" alt="WomenSafe App" style="max-height:400px;object-fit:cover;border-radius:16px;" />
+                  <p style="text-align:left;">WomenSafe is a comprehensive women's safety mobile application developed as my B.Sc. thesis project. The app addresses personal safety concerns by providing real-time incident reporting, safe route navigation that avoids hazardous zones, and one-tap SOS emergency alerts sent to trusted contacts.</p>
+                  <p style="text-align:left;">Key features include: live map with incident pins, route comparison (safe vs. standard), user authentication with Firebase, incident category filtering, and a custom sidebar navigation with location-biased search powered by the Nominatim API.</p>
+                  <ul class="list-inline mt-3">
+                    <li><strong>Category:</strong> Mobile Application</li>
+                    <li><strong>Tech:</strong> React Native, Expo, Firebase, Leaflet.js</li>
+                    <li><strong>Year:</strong> 2024–2025</li>
+                    <li><strong>Role:</strong> Full-Stack Developer</li>
+                  </ul>
+                  <button class="btn btn-primary mt-3" data-dismiss="modal" type="button"><i class="fas fa-times mr-1"></i> Close Project</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="portfolio-modal modal fade" id="portfolioModal2" tabindex="-1" role="dialog" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="close-modal" data-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+          <div class="container py-5">
+            <div class="row justify-content-center">
+              <div class="col-lg-10">
+                <div class="modal-body text-center">
+                  <h2 class="text-uppercase">Personal Portfolio</h2>
+                  <p class="item-intro">Responsive Web Design — LimeLightR Internship Task</p>
+                  <img class="img-fluid d-block mx-auto rounded mb-4" src="assets/img/portfolio/portfolio-site.png" alt="Portfolio Website" style="max-height:400px;object-fit:cover;border-radius:16px;" />
+                  <p style="text-align:left;">This very website you're viewing! Built on a Bootstrap 4 foundation and heavily customized with a dark glassmorphism aesthetic, smooth CSS animations, gradient effects, and custom typography using the Outfit and Fira Code font families.</p>
+                  <p style="text-align:left;">Features responsive design with mobile-first principles, intersectionObserver reveal animations, animated hero section with typed text, and semantic HTML5 structure for SEO.</p>
+                  <ul class="list-inline mt-3">
+                    <li><strong>Category:</strong> Web Design</li>
+                    <li><strong>Tech:</strong> HTML5, CSS3, JavaScript, Bootstrap 4</li>
+                    <li><strong>Year:</strong> 2026</li>
+                    <li><strong>Role:</strong> Designer &amp; Developer</li>
+                  </ul>
+                  <button class="btn btn-primary mt-3" data-dismiss="modal" type="button"><i class="fas fa-times mr-1"></i> Close Project</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="portfolio-modal modal fade" id="portfolioModal3" tabindex="-1" role="dialog" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="close-modal" data-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+          <div class="container py-5">
+            <div class="row justify-content-center">
+              <div class="col-lg-10">
+                <div class="modal-body text-center">
+
+                  <h2 class="text-uppercase">IP Intelligence & Weather Tracker</h2>
+                  <p class="item-intro">Real-time IP geolocation, localized weather intelligence, and network device logs</p>
+
+                  <div style="width:100%; height:250px; background:linear-gradient(135deg, #1e3a8a, #3b82f6); display:flex; align-items:center; justify-content:center; border-radius:16px; margin-bottom:24px; box-shadow: 0 4px 20px rgba(0,0,0,0.15);">
+                    <i class="fas fa-network-wired" style="font-size:6rem; color:#60a5fa;"></i>
+                  </div>
+
+                  <p style="text-align:left;">
+                    A comprehensive IP intelligence platform designed to discover, geolocate, and monitor active network nodes. By integrating advanced IP lookup APIs with localized weather telemetry, the application provides an instant environmental snapshot of the tracked IP's location.
+                  </p>
+
+                  <div class="row text-left my-4" style="text-align: left;">
+                    <div class="col-md-6 mb-3">
+                      <h5><i class="fas fa-cloud-sun text-primary mr-2"></i> Weather Sync</h5>
+                      <p class="text-muted small">Automatically fetches real-time meteorological data (temperature, conditions, and local time) matching the target IP's coordinates.</p>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <h5><i class="fas fa-history text-primary mr-2"></i> Search History</h5>
+                      <p class="text-muted small">Features a persistent audit log tracking previously queried IP addresses, complete with response timestamps and basic ISP metadata.</p>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <h5><i class="fas fa-star text-primary mr-2"></i> Favorite Devices</h5>
+                      <p class="text-muted small">Enables users to bookmark specific IPs, assign custom aliases (e.g., "Home Router", "HQ Server"), and flag them for quick-access monitoring.</p>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <h5><i class="fas fa-map-marked-alt text-primary mr-2"></i> Geo-Fencing</h5>
+                      <p class="text-muted small">Utilizes interactive map overlays to plot exact coordinate hits alongside ISP boundaries and regional network hubs.</p>
+                    </div>
+                  </div>
+
+                  <ul class="list-inline mt-4 pt-3" style="border-top: 1px solid #eee;">
+                    <li><strong>Category:</strong> Networking / Utilities</li>
+                    <li><strong>Tech:</strong> React, OpenWeatherMap API, ipapi, Leaflet.js, LocalStorage</li>
+                    <li><strong>Year:</strong> 2026</li>
+                    <li><strong>Role:</strong> Frontend / API Integration</li>
+                  </ul>
+
+                  <button class="btn btn-primary mt-3" data-dismiss="modal" type="button"><i class="fas fa-times mr-1"></i> Close Project</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="portfolio-modal modal fade" id="portfolioModal4" tabindex="-1" role="dialog" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="close-modal" data-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+          <div class="container py-5">
+            <div class="row justify-content-center">
+              <div class="col-lg-10">
+                <div class="modal-body text-center">
+                  <h2 class="text-uppercase">B.Sc. Thesis — WomenSafe</h2>
+                  <p class="item-intro">Academic Research &amp; Technical Documentation</p>
+                  <div style="width:100%;height:250px;background:linear-gradient(135deg,#1a0533,#0f0c29);display:flex;align-items:center;justify-content:center;border-radius:16px;margin-bottom:24px;">
+                    <i class="fas fa-file-alt" style="font-size:6rem;color:#a78bfa;"></i>
+                  </div>
+                  <p style="text-align:left;">Comprehensive B.Sc. thesis documenting the entire WomenSafe application lifecycle — from requirements gathering and system architecture design, through implementation, testing methodologies, and future scope. Written in strict academic format following university guidelines.</p>
+                  <p style="text-align:left;">The document covers user authentication module, safe navigation implementation, incident reporting system, UI/UX decision rationale, and a full testing strategy with unit and integration tests.</p>
+                  <ul class="list-inline mt-3">
+                    <li><strong>Category:</strong> Academic Research</li>
+                    <li><strong>Format:</strong> PDF — Academic Thesis</li>
+                    <li><strong>Year:</strong> 2025</li>
+                    <li><strong>Role:</strong> Author &amp; Developer</li>
+                  </ul>
+                  <button class="btn btn-primary mt-3" data-dismiss="modal" type="button"><i class="fas fa-times mr-1"></i> Close Project</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="portfolio-modal modal fade" id="portfolioModal5" tabindex="-1" role="dialog" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="close-modal" data-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+          <div class="container py-5">
+            <div class="row justify-content-center">
+              <div class="col-lg-10">
+                <div class="modal-body text-center">
+                  <h2 class="text-uppercase">Incident Reporting Module</h2>
+                  <p class="item-intro">Real-time incident submission and map visualization</p>
+                  <div style="width:100%;height:250px;background:linear-gradient(135deg,#0a1628,#0f2040);display:flex;align-items:center;justify-content:center;border-radius:16px;margin-bottom:24px;">
+                    <i class="fas fa-exclamation-circle" style="font-size:6rem;color:#ef4444;"></i>
+                  </div>
+                  <p style="text-align:left;">A React-based component that allows users to report safety incidents in real-time. Reports are stored in Firebase Realtime Database and immediately reflected on the shared map for all users. Incidents can be filtered by resolution status and category type.</p>
+                  <p style="text-align:left;">Features include: incident category selection (harassment, theft, danger zone), location auto-detection, report submission modal, and automatic filtering of resolved incidents from the map view.</p>
+                  <ul class="list-inline mt-3">
+                    <li><strong>Category:</strong> Feature Module</li>
+                    <li><strong>Tech:</strong> React, Firebase Realtime DB, Leaflet.js</li>
+                    <li><strong>Year:</strong> 2024</li>
+                    <li><strong>Role:</strong> Frontend Developer</li>
+                  </ul>
+                  <button class="btn btn-primary mt-3" data-dismiss="modal" type="button"><i class="fas fa-times mr-1"></i> Close Project</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.min.js"></script>
+    <script src="js/scripts.js"></script>
+
+    <script>
+      // ── AJAX Form Submission (Web3Forms Implementation)
+      const form = document.getElementById('contactForm');
+      const result = document.getElementById('form-result');
+
+      form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const formData = new FormData(form);
+        const object = Object.fromEntries(formData);
+        const json = JSON.stringify(object);
+        result.style.color = '#a78bfa';
+        result.innerHTML = "Sending message...";
+
+        fetch('https://api.web3forms.com/submit', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                },
+                body: json
+            })
+            .then(async (response) => {
+                let json = await response.json();
+                if (response.status == 200) {
+                    result.style.color = '#10b981'; // Success Green
+                    result.innerHTML = "Message sent successfully!";
+                    form.reset();
+                } else {
+                    console.log(response);
+                    result.style.color = '#ef4444'; // Error Red
+                    result.innerHTML = json.message || "Something went wrong!";
+                }
+            })
+            .catch(error => {
+                console.log(error);
+                result.style.color = '#ef4444';
+                result.innerHTML = "Server connection timed out!";
+            })
+            .then(() => {
+                setTimeout(() => {
+                    result.innerHTML = "";
+                }, 5000);
+            });
+      });
+
+      // ── Hero Particles
+      (function () {
+        const container = document.getElementById('particles');
+        const count = 40;
+        for (let i = 0; i < count; i++) {
+          const p = document.createElement('div');
+          p.classList.add('particle');
+          const size = Math.random() * 3 + 1;
+          p.style.cssText = `
+            width: ${size}px;
+            height: ${size}px;
+            left: ${Math.random() * 100}%;
+            animation-duration: ${Math.random() * 15 + 10}s;
+            animation-delay: ${Math.random() * 10}s;
+            background: ${Math.random() > 0.5 ? '#a78bfa' : '#06b6d4'};
+            opacity: ${Math.random() * 0.7 + 0.3};
+          `;
+          container.appendChild(p);
+        }
+      })();
+
+      // ── Typed Text
+      (function () {
+        const phrases = [
+          'Building mobile apps 📱',
+          'Crafting web experiences 🌐',
+          'Writing clean code ✨',
+          'Learning every day 🚀',
+          'CS Student @ University 🎓',
+          'LimeLightR Intern 💼'
+        ];
+        let pi = 0, ci = 0, deleting = false;
+        const el = document.getElementById('typed-text');
+
+        function type() {
+          const current = phrases[pi];
+          if (!deleting) {
+            el.textContent = current.slice(0, ci + 1);
+            ci++;
+            if (ci === current.length) { deleting = true; setTimeout(type, 1800); return; }
+          } else {
+            el.textContent = current.slice(0, ci - 1);
+            ci--;
+            if (ci === 0) { deleting = false; pi = (pi + 1) % phrases.length; }
+          }
+          setTimeout(type, deleting ? 60 : 90);
+        }
+        setTimeout(type, 1500);
+      })();
+
+      // ── Scroll Reveal
+      (function () {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+            }
+          });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll('.reveal').forEach(function (el) {
+          observer.observe(el);
+        });
+      })();
+
+      // ── Stagger reveal for cards
+      document.querySelectorAll('.row .reveal').forEach(function (el, i) {
+        el.style.transitionDelay = (i % 3) * 0.12 + 's';
+      });
+    </script>
+  </body>
+</html>
